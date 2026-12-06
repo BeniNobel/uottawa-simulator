@@ -1,0 +1,186 @@
+.multiplayer-labels {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+  color: var(--ink);
+}
+body:not(.in-game) .multiplayer-labels {
+  visibility: hidden;
+}
+.multiplayer-labels__tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-shadow: 0 1px 3px rgba(14, 18, 70, 0.8);
+  opacity: 0.72;
+  will-change: transform;
+}
+
+.emoji-chat {
+  position: fixed;
+  z-index: 5;
+  left: calc(18px + var(--sl));
+  bottom: calc(18px + var(--sb));
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+  width: min(340px, calc(100vw - 36px - var(--sl) - var(--sr)));
+  color: var(--ink);
+  font-size: 13px;
+}
+body:not(.in-game) .emoji-chat {
+  visibility: hidden;
+}
+.emoji-chat button {
+  font: inherit;
+  cursor: pointer;
+}
+.emoji-chat__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: start;
+  min-height: 32px;
+  padding: 6px 12px;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  backdrop-filter: var(--blur);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.emoji-chat__toggle kbd {
+  padding: 2px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+body.playing .emoji-chat__toggle {
+  opacity: 0.55;
+}
+.emoji-chat__toggle:hover {
+  opacity: 1;
+  background: rgb(246 238 242 / 0.1);
+}
+.emoji-chat__panel {
+  padding: 12px 14px;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  backdrop-filter: var(--blur);
+}
+.emoji-chat__panel[hidden] {
+  display: none;
+}
+.emoji-chat__heading {
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.62;
+}
+.emoji-chat__choices {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
+.emoji-chat__choice {
+  height: 42px;
+  color: var(--ink);
+  background: rgb(246 238 242 / 0.06);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 23px;
+}
+.emoji-chat__choice:hover,
+.emoji-chat__choice:focus-visible {
+  background: rgb(246 238 242 / 0.18);
+}
+.emoji-chat__preview {
+  min-height: 50px;
+  margin-top: 10px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 24px;
+  text-align: center;
+}
+.emoji-chat__actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+.emoji-chat__actions button {
+  flex: 1;
+  min-height: 34px;
+  color: var(--ink);
+  background: rgb(246 238 242 / 0.08);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.emoji-chat__actions button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.emoji-chat__feedback {
+  min-height: 20px;
+  font-size: 12px;
+  text-shadow: 0 1px 3px rgb(6 8 20 / 0.85);
+}
+.emoji-chat__log {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-height: min(34vh, 300px);
+  overflow-y: auto;
+  scrollbar-width: none;
+  pointer-events: none;
+}
+.emoji-chat__line {
+  overflow-wrap: anywhere;
+  text-shadow: 0 1px 3px rgb(6 8 20 / 0.85);
+}
+.emoji-chat__line b {
+  margin-right: 6px;
+  font-weight: 300;
+  opacity: 0.62;
+}
+.emoji-chat:has(.emoji-chat__panel[hidden]) .emoji-chat__line:not(.peek) {
+  display: none;
+}
+.emoji-chat:not(:has(.emoji-chat__panel[hidden])) .emoji-chat__log {
+  padding: 12px 14px;
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  backdrop-filter: var(--blur);
+}
+@media (pointer: coarse) {
+  .emoji-chat {
+    left: auto;
+    right: calc(12px + var(--sr));
+    bottom: auto;
+    top: calc(66px + var(--st));
+    width: min(300px, calc(100vw - 24px - var(--sl) - var(--sr)));
+    align-items: flex-end;
+  }
+  .emoji-chat__panel {
+    width: 100%;
+  }
+}

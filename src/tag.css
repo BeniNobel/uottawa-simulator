@@ -1,0 +1,303 @@
+.tag-prompt,
+.tag-ask,
+.tag-hud,
+.tag-board,
+.tag-flash,
+.tag-marks {
+  position: fixed;
+  color: var(--ink);
+  font-family: inherit;
+}
+.tag-prompt {
+  left: 50%;
+  bottom: calc(15vh + 64px + var(--sb));
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: calc(100vw - 32px);
+  padding: 11px 17px;
+  transform: translate(-50%, 8px);
+  opacity: 0;
+  pointer-events: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.09em;
+  white-space: nowrap;
+  transition:
+    opacity 0.2s,
+    transform 0.2s var(--ease);
+}
+.tag-prompt.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+.tag-prompt kbd {
+  display: grid;
+  place-items: center;
+  min-width: 25px;
+  height: 25px;
+  padding: 0 5px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  font: inherit;
+  font-size: 11px;
+}
+.tag-ask {
+  top: calc(64px + var(--st));
+  left: 50%;
+  z-index: 8;
+  width: min(340px, calc(100vw - 28px));
+  padding: 20px;
+  opacity: 0;
+  transform: translate(-50%, -8px);
+  pointer-events: none;
+  transition:
+    opacity 0.2s,
+    transform 0.2s var(--ease);
+  overflow: hidden;
+}
+.tag-ask.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+.tag-ask b {
+  display: block;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+.tag-ask small {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--dim);
+}
+.tag-ask__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.tag-ask__actions .btn {
+  min-height: 38px;
+  padding-inline: 14px;
+  font-size: 10px;
+}
+.tag-ask__bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--ink);
+  transform-origin: left;
+}
+.tag-hud {
+  top: calc(70px + var(--st));
+  left: 50%;
+  z-index: 4;
+  width: min(360px, calc(100vw - 40px));
+  text-align: center;
+  transform: translateX(-50%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  text-shadow: 0 1px 5px rgb(0 0 0 / 0.65);
+}
+.tag-hud.on {
+  opacity: 1;
+}
+.tag-hud b {
+  display: block;
+  font-size: 20px;
+  font-weight: 300;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+}
+.tag-hud span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.tag-hud small {
+  display: block;
+  margin-top: 6px;
+  color: var(--dim);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+}
+.tag-leave {
+  margin-top: 10px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--glass);
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.tag-hold {
+  width: 120px;
+  height: 2px;
+  margin: 8px auto 0;
+  background: var(--ink);
+  transform-origin: left;
+}
+.tag-flash {
+  top: 38%;
+  left: 50%;
+  z-index: 8;
+  width: min(440px, calc(100vw - 24px));
+  text-align: center;
+  transform: translate(-50%, 14px);
+  opacity: 0;
+  pointer-events: none;
+  text-shadow: 0 2px 14px rgb(0 0 0 / 0.85);
+}
+.tag-flash.show {
+  animation: tag-flash 2.8s both;
+}
+.tag-flash b {
+  display: block;
+  font-size: clamp(22px, 4vw, 38px);
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-indent: 0.25em;
+}
+.tag-flash span {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+@keyframes tag-flash {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 14px);
+  }
+  14%,
+  70% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+.tag-marks {
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+.tag-mark {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+  text-align: center;
+  font-size: 11px;
+  text-shadow: 0 1px 5px rgb(0 0 0 / 0.8);
+}
+.tag-mark__arrow {
+  font-size: 22px;
+  line-height: 18px;
+}
+.tag-mark__label {
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--glass);
+}
+.tag-mark.it .tag-mark__label {
+  border-color: rgb(246 238 242 / 0.65);
+  background: rgb(6 8 20 / 0.68);
+}
+.tag-mark.edge .tag-mark__arrow {
+  transform: rotate(180deg);
+}
+.tag-board {
+  top: 50%;
+  left: 50%;
+  z-index: 9;
+  width: min(390px, calc(100vw - 32px));
+  max-height: min(650px, calc(100dvh - 32px));
+  overflow: auto;
+  padding: 24px;
+  text-align: center;
+  transform: translate(-50%, -48%);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.2s,
+    transform 0.2s var(--ease);
+}
+.tag-board.on {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+.tag-board h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-indent: 0.25em;
+}
+.tag-board p {
+  margin: 8px 0 18px;
+  font-size: 12px;
+  color: var(--dim);
+}
+.tag-board ol {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+.tag-board li {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 9px 4px;
+  border-top: 1px solid var(--hair);
+  font-size: 12px;
+  text-align: left;
+}
+.tag-board li span:nth-child(2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tag-board li.me {
+  background: rgb(246 238 242 / 0.07);
+}
+body:not(.in-game)
+  :is(.tag-prompt, .tag-ask, .tag-hud, .tag-board, .tag-flash, .tag-marks) {
+  visibility: hidden;
+}
+@media (max-width: 760px) {
+  .tag-hud {
+    top: calc(72px + var(--st));
+    left: auto;
+    right: calc(12px + var(--sr));
+    width: min(200px, calc(100vw - 210px));
+    transform: none;
+  }
+  .tag-hud b {
+    font-size: 15px;
+  }
+  .tag-hud small {
+    font-size: 9px;
+  }
+  .tag-prompt {
+    bottom: calc(188px + var(--sb));
+    font-size: 11px;
+  }
+}

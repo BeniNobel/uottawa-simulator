@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "uottawa-simulator",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-30",
+  "routes": [
+    { "pattern": "uosimulator.beninobel.com", "custom_domain": true },
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CAMPUS_ROOM",
+        "class_name": "CampusRoom",
+      },
+    ],
+  },
+  "exports": {
+    "CampusRoom": {
+      "type": "durable-object",
+      "storage": "sqlite",
+    },
+  },
+}
