@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "note": "Observed material families, translated into the simulator palette. Hex colours are art-direction estimates, not sampled measurements.",
+  "buildings": {
+    "w68665449": {
+      "kind": "historic",
+      "wall": "#d5c7af",
+      "window": "#50504a",
+      "roof": "#898981",
+      "trim": "#e3d8c2",
+      "accents": [
+        "warm stone",
+        "classical portico",
+        "broad front stair"
+      ],
+      "reference": "tabaret.json"
+    },
+    "w34244676": {
+      "kind": "glass",
+      "wall": "#9aaeb0",
+      "window": "#314b55",
+      "roof": "#666d70",
+      "trim": "#c3d0cc",
+      "accents": [
+        "south glass atrium",
+        "long rail-facing structural bays"
+      ],
+      "reference": "site.json"
+    },
+    "w34244686": {
+      "kind": "institutional",
+      "wall": "#b2a79b",
+      "window": "#475158",
+      "roof": "#807c77",
+      "trim": "#c9c0b4",
+      "accents": [
+        "stepped roof masses",
+        "plaza-facing doors"
+      ],
+      "reference": "ucu.json"
+    },
+    "w255243603": {
+      "kind": "institutional",
+      "wall": "#b2a79b",
+      "window": "#475158",
+      "roof": "#807c77",
+      "trim": "#c9c0b4",
+      "accents": [
+        "connected UCU wing"
+      ],
+      "reference": "ucu.json"
+    },
+    "w789366444": {
+      "kind": "institutional",
+      "wall": "#b2a79b",
+      "window": "#475158",
+      "roof": "#807c77",
+      "trim": "#c9c0b4",
+      "accents": [
+        "connected UCU wing"
+      ],
+      "reference": "ucu.json"
+    },
+    "w638327780": {
+      "kind": "glass",
+      "wall": "#c2ceca",
+      "window": "#526b72",
+      "roof": "#9aa4a1",
+      "trim": "#e0e4dc",
+      "accents": [
+        "angled footprint",
+        "multiple roof surfaces"
+      ],
+      "reference": "crx.json"
+    },
+    "w264538297": {
+      "kind": "glass",
+      "wall": "#b6c0bd",
+      "window": "#4b6068",
+      "roof": "#7c8586",
+      "trim": "#d8ded8",
+      "accents": [
+        "twelve-storey mass",
+        "two broad roof sections"
+      ],
+      "reference": "desmarais.json"
+    },
+    "w638327786": {
+      "kind": "glass",
+      "wall": "#d5d8cd",
+      "window": "#526b70",
+      "roof": "#9fa8a2",
+      "trim": "#edf0e7",
+      "accents": [
+        "angled tower",
+        "green roof sections"
+      ],
+      "reference": "fss.json"
+    },
+    "w1095291061": {
+      "kind": "glass",
+      "wall": "#dddeda",
+      "window": "#687f83",
+      "roof": "#c5c9c4",
+      "trim": "#f0f0e9",
+      "accents": [
+        "long L-shaped building",
+        "river-facing entrance"
+      ],
+      "reference": "lees.json"
+    },
+    "w68665290": {
+      "kind": "concrete",
+      "wall": "#b6b1a7",
+      "window": "#343d41",
+      "roof": "#8b8b86",
+      "trim": "#d0c9bc",
+      "accents": [
+        "projecting concrete upper bays",
+        "dark window ribbons",
+        "signed plaza entrance"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w162799164": {
+      "kind": "concrete",
+      "wall": "#c5c7c3",
+      "window": "#3c5159",
+      "roof": "#9a9d99",
+      "trim": "#e2e3dc",
+      "accents": [
+        "sloping glazed south atrium",
+        "broad stairs and ramp",
+        "ground passage"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w638327782": {
+      "kind": "concrete",
+      "wall": "#bcb9b0",
+      "window": "#41535c",
+      "roof": "#999b96",
+      "trim": "#d9d5cb",
+      "accents": [
+        "closely spaced vertical concrete fins",
+        "glass-wing entrance"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w68665287": {
+      "kind": "historic",
+      "wall": "#beb8aa",
+      "window": "#3e4749",
+      "roof": "#777673",
+      "trim": "#ded8c9",
+      "accents": [
+        "fortress-like stone facade",
+        "dark roofline",
+        "raised central bay"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w55448742": {
+      "kind": "historic",
+      "wall": "#c4bcab",
+      "window": "#4c5050",
+      "roof": "#817f79",
+      "trim": "#e0d8c8",
+      "accents": [
+        "pale stone facade",
+        "arched upper windows",
+        "horizontal string course",
+        "dark projecting cornice"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w307247853": {
+      "kind": "glass",
+      "wall": "#758893",
+      "window": "#38525f",
+      "roof": "#4d5b61",
+      "trim": "#aebbc0",
+      "accents": [
+        "five-storey dark upper mass",
+        "glass corner",
+        "overhanging roof"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w60923582": {
+      "kind": "glass",
+      "wall": "#bfc2b9",
+      "window": "#5e7d86",
+      "roof": "#878c88",
+      "trim": "#e1e2d9",
+      "accents": [
+        "broad glazed frontage",
+        "light masonry wing piers"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w638327769": {
+      "kind": "residence",
+      "wall": "#b68872",
+      "window": "#40505b",
+      "roof": "#8e8d85",
+      "trim": "#ddd5c5",
+      "accents": [
+        "red brick vertical piers",
+        "light panel facade",
+        "regular window rows"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w68710212": {
+      "kind": "concrete",
+      "wall": "#a9a69b",
+      "window": "#454c4f",
+      "roof": "#747772",
+      "trim": "#cac5b8",
+      "accents": [
+        "deep concrete floor bands",
+        "vertical stair glazing"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w60923578": {
+      "kind": "glass",
+      "wall": "#c6c7bc",
+      "window": "#608392",
+      "roof": "#777f80",
+      "trim": "#e1dfd3",
+      "accents": [
+        "upper glazed bands",
+        "ground-level mapped passage",
+        "light panel wings"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w68665491": {
+      "kind": "concrete",
+      "wall": "#c6c4ba",
+      "window": "#50585b",
+      "roof": "#8a8b84",
+      "trim": "#e1ddd2",
+      "accents": [
+        "light upper cladding",
+        "horizontal window ribbon",
+        "elevated passage"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w152488094": {
+      "kind": "historic",
+      "wall": "#b5a88c",
+      "window": "#3e4140",
+      "roof": "#77746c",
+      "trim": "#d8c9aa",
+      "accents": [
+        "stone buttresses",
+        "pointed upper windows",
+        "dark roof parapet"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w123936823": {
+      "kind": "historic",
+      "wall": "#ccc8b8",
+      "window": "#40505b",
+      "roof": "#8b8b82",
+      "trim": "#e4dfd0",
+      "accents": [
+        "light masonry",
+        "arched upper windows",
+        "stone arch over mapped south entrance"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w68709953": {
+      "kind": "concrete",
+      "wall": "#bbb9ae",
+      "window": "#4c5c61",
+      "roof": "#898b84",
+      "trim": "#d7d3c6",
+      "accents": [
+        "cantilevered canopy at mapped main entrance",
+        "glazed entry frontage"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w638327766": {
+      "kind": "glass",
+      "wall": "#a5bac4",
+      "window": "#416574",
+      "roof": "#65727a",
+      "trim": "#d8e0df",
+      "accents": [
+        "patterned blue facade",
+        "small square windows",
+        "dark glazed base",
+        "dark roof service band"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w68665368": {
+      "kind": "concrete",
+      "wall": "#c6c0b2",
+      "window": "#454f52",
+      "roof": "#89867b",
+      "trim": "#e3dccc",
+      "accents": [
+        "pale brick window grid",
+        "arched mapped entrance"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w164257817": {
+      "kind": "concrete",
+      "wall": "#bcbdb4",
+      "window": "#3d5056",
+      "roof": "#888b84",
+      "trim": "#dadad0",
+      "accents": [
+        "long light facade",
+        "rounded stair cores following mapped footprint",
+        "vertical ribs on curved cores"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w172333296": {
+      "kind": "concrete",
+      "wall": "#bdbbb1",
+      "window": "#394d55",
+      "roof": "#858780",
+      "trim": "#dedbd1",
+      "accents": [
+        "red entrance volume at mapped north approach",
+        "tall glazed grid",
+        "broad sports hall mass"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w165790733": {
+      "kind": "concrete",
+      "wall": "#d0cfc6",
+      "window": "#3d4e55",
+      "roof": "#92928c",
+      "trim": "#e9e7df",
+      "accents": [
+        "light masonry facade",
+        "tall glazed portal at mapped entrance",
+        "rectangular upper windows"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w211354756": {
+      "kind": "institutional",
+      "wall": "#ca9d60",
+      "window": "#415f60",
+      "roof": "#554943",
+      "trim": "#d1a15d",
+      "accents": [
+        "ochre upper facade",
+        "rust-red ground floor",
+        "projecting corner bay",
+        "dark cornice"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w460374516": {
+      "kind": "historic",
+      "wall": "#a35a42",
+      "window": "#3f4844",
+      "roof": "#555d53",
+      "trim": "#d6c9a9",
+      "accents": [
+        "red-brick house",
+        "steep front gable",
+        "pale gable trim"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w460374515": {
+      "kind": "historic",
+      "wall": "#a35a42",
+      "window": "#3f4844",
+      "roof": "#555d53",
+      "trim": "#d6c9a9",
+      "accents": [
+        "red-brick house",
+        "steep front gable",
+        "pale gable trim"
+      ],
+      "reference": "campus-photo-inventory.json"
+    },
+    "w34244683": {
+      "kind": "residence",
+      "wall": "#bdb9af",
+      "window": "#4d6c7b",
+      "roof": "#858884",
+      "trim": "#d9d6ce",
+      "accents": [
+        "red brick podium on the plaza frontage",
+        "tall blue glazed bays",
+        "pale upper tower"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w255242862": {
+      "kind": "residence",
+      "wall": "#b98164",
+      "window": "#43585f",
+      "roof": "#8e9089",
+      "trim": "#d9d5c8",
+      "accents": [
+        "warm brick lower facade",
+        "pale upper storey",
+        "light horizontal cornice"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w68665260": {
+      "kind": "residence",
+      "wall": "#a96f58",
+      "window": "#4e6266",
+      "roof": "#8e8b82",
+      "trim": "#c5b7a4",
+      "accents": [
+        "long red brick facade",
+        "pale parapet band",
+        "dark balcony rails"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w620505980": {
+      "kind": "residence",
+      "wall": "#ab7066",
+      "window": "#4b7184",
+      "roof": "#858985",
+      "trim": "#d7d1bf",
+      "accents": [
+        "brick upper floors",
+        "pale ground floor",
+        "blue glazed windows"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w68710071": {
+      "kind": "residence",
+      "wall": "#555c5b",
+      "window": "#557c88",
+      "roof": "#606a68",
+      "trim": "#c3cfc9",
+      "accents": [
+        "dark and patterned light facade halves",
+        "green roof edge and ground band",
+        "glazed street level"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w684646555": {
+      "kind": "residence",
+      "wall": "#c4cbc9",
+      "window": "#657f87",
+      "roof": "#858e8c",
+      "trim": "#e3e7e1",
+      "accents": [
+        "red brick lower floors",
+        "light panel upper floors",
+        "gray horizontal bands"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w264398863": {
+      "kind": "concrete",
+      "wall": "#d5d2b9",
+      "window": "#60747a",
+      "roof": "#999a8e",
+      "trim": "#e4e0c8",
+      "accents": [
+        "pale concrete tower",
+        "repeating horizontal window bands",
+        "glazed lower floors"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w55411744": {
+      "kind": "residence",
+      "wall": "#746f6b",
+      "window": "#557b88",
+      "roof": "#666461",
+      "trim": "#aaa49d",
+      "accents": [
+        "dark masonry tower",
+        "tall glazed corner strip",
+        "lighter street-level base"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w152493249": {
+      "kind": "residence",
+      "wall": "#a88f82",
+      "window": "#50656b",
+      "roof": "#817e79",
+      "trim": "#d5cbbb",
+      "accents": [
+        "brown masonry upper floors",
+        "light stone lower facade",
+        "horizontal floor trim"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w264398853": {
+      "kind": "residence",
+      "wall": "#8b5e52",
+      "window": "#414f56",
+      "roof": "#77746e",
+      "trim": "#c9c6b7",
+      "accents": [
+        "brown brick tower",
+        "vertical brick piers",
+        "pale concrete window spandrels",
+        "concrete plinth"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w264398854": {
+      "kind": "residence",
+      "wall": "#8a5a4b",
+      "window": "#55666b",
+      "roof": "#767771",
+      "trim": "#a6a49a",
+      "accents": [
+        "brown brick tower",
+        "broad gray concrete window strip",
+        "horizontal window ribbons"
+      ],
+      "reference": "residence-photo-review.json"
+    },
+    "w60923581": {
+      "kind": "institutional",
+      "wall": "#d9dcd8",
+      "window": "#414b4b",
+      "roof": "#696c69",
+      "trim": "#eef0eb",
+      "accents": [
+        "dark horizontally ribbed upper cladding",
+        "pale vertical panels near the entrance",
+        "flat roof"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w264398861": {
+      "kind": "glass",
+      "wall": "#c9c7bc",
+      "window": "#557d91",
+      "roof": "#92958e",
+      "trim": "#d9d8cb",
+      "accents": [
+        "pale concrete and masonry",
+        "blue glass bands",
+        "vertical piers"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w68710222": {
+      "kind": "glass",
+      "wall": "#c9c7bc",
+      "window": "#557d91",
+      "roof": "#92958e",
+      "trim": "#d9d8cb",
+      "accents": [
+        "pale masonry towers",
+        "blue glass bands",
+        "vertical piers"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w638327765": {
+      "kind": "institutional",
+      "wall": "#c9baa5",
+      "window": "#52758a",
+      "roof": "#8b8982",
+      "trim": "#ddd0bb",
+      "accents": [
+        "tan masonry",
+        "tall blue lower glazing",
+        "narrow upper windows"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w638327787": {
+      "kind": "concrete",
+      "wall": "#c5c0b4",
+      "window": "#60838b",
+      "roof": "#a5a39a",
+      "trim": "#d1caba",
+      "accents": [
+        "single storey",
+        "concrete colonnade",
+        "recessed glazing",
+        "canopy fascia"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w460673432": {
+      "kind": "concrete",
+      "wall": "#d3d0bd",
+      "window": "#68858b",
+      "roof": "#94978e",
+      "trim": "#e1deca",
+      "accents": [
+        "pale precast concrete",
+        "low glazed wing",
+        "horizontal bands"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w485160833": {
+      "kind": "institutional",
+      "wall": "#9a6150",
+      "window": "#607582",
+      "roof": "#777b75",
+      "trim": "#c7b8a8",
+      "accents": [
+        "red-brown brick",
+        "wide horizontal windows",
+        "glass-block vertical strip"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w68665305": {
+      "kind": "institutional",
+      "wall": "#ae7252",
+      "window": "#a5bdba",
+      "roof": "#77786f",
+      "trim": "#d0c9b7",
+      "accents": [
+        "orange brick",
+        "glass-block windows",
+        "concrete floor bands"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w638313811": {
+      "kind": "historic",
+      "wall": "#d9d6ce",
+      "window": "#53606a",
+      "roof": "#4b4b4b",
+      "trim": "#c6bcae",
+      "accents": [
+        "white-painted brick",
+        "dark cornice",
+        "tall narrow windows"
+      ],
+      "reference": "priority-building-photo-review.json"
+    },
+    "w460374513": {
+      "kind": "historic",
+      "wall": "#c8b9a2",
+      "window": "#5b6670",
+      "roof": "#5d5d5b",
+      "trim": "#ddd1bb",
+      "accents": [
+        "historic masonry",
+        "restored cornice",
+        "narrow windows"
+      ],
+      "reference": "priority-building-photo-review.json"
+    }
+  }
+}

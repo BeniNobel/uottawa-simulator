@@ -1,0 +1,18 @@
+{
+  "place": "Social Sciences Building and University Square edge",
+  "osmIds": ["w638327786"],
+  "footprintBoundsMetres": { "eastWest": 74.0, "northSouth": 72.2, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.685078, 45.420825, -75.682678, 45.422625],
+    "observed": ["Strongly angled building mass beside the rail corridor", "Multiple roof levels with planted sections and glass-covered sections", "Large patterned pedestrian square on the east side"]
+  },
+  "groundSources": [
+    "https://www.uottawa.ca/faculty-social-sciences/about-fss-building",
+    "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2021-12/outdoor-spaces_map-uottawa.pdf"
+  ],
+  "observed": ["Fifteen-storey building with significant green-roof surfaces", "University Square is a named outdoor space next to the building"],
+  "unknowns": ["Exact planted-roof boundaries", "Façade module widths", "Square paving dimensions and furniture positions"],
+  "confidence": "medium"
+}

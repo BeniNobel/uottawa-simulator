@@ -1,0 +1,15 @@
+{
+  "place": "200 Lees Faculty of Health Sciences and river approach",
+  "osmIds": ["w1095291061"],
+  "footprintBoundsMetres": { "eastWest": 143.3, "northSouth": 99.0, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.6691, 45.41475, -75.6667, 45.41655],
+    "observed": ["Long light-coloured L-shaped roof around an open landscaped court", "Curved walking paths and planting between building and river", "Parking and vehicle approach north of the building"]
+  },
+  "groundSources": ["https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/200-lees-fhs"],
+  "observed": ["FHS building opened in 2023", "Exterior entrances on north, courtyard, southwest, and river-facing south sides", "Rideau River immediately south of Lees campus"],
+  "unknowns": ["Exact courtyard paving and stair elevations", "Riverside railing detail", "Façade materials and glazing rhythm"],
+  "confidence": "medium"
+}

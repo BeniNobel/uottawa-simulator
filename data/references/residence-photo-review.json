@@ -1,0 +1,93 @@
+{
+  "reviewed": "2026-12-05",
+  "records": [
+    {
+      "osmId": "w34244683",
+      "name": "90 University Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/90-university",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/90U-building-outside-7.jpg?itok=BKmHo-M8",
+      "observed": ["Red brick plaza podium", "tall blue glazed bays", "pale upper tower"],
+      "modelScope": "Source-backed palette and south frontage material break; tower subfootprint and entrance thresholds remain unmeasured."
+    },
+    {
+      "osmId": "w255242862",
+      "name": "Hyman Soloway Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/hyman-soloway",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/HYS-building-outside-2.jpg?itok=7k3vw7OU",
+      "observed": ["Warm brick lower facade", "pale upper storey", "light continuous cornice"],
+      "modelScope": "Source-backed palette and south frontage upper-storey break; exact window spacing is stylised."
+    },
+    {
+      "osmId": "w68665260",
+      "name": "Leblanc Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/leblanc",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/LBC-building-outside-2.jpg?itok=6x4ASkSA",
+      "observed": ["Long red-brick frontage", "light parapet", "narrow dark balcony rails"],
+      "modelScope": "Source-backed color palette on the mapped footprint; balcony positions remain unmeasured."
+    },
+    {
+      "osmId": "w620505980",
+      "name": "Henderson Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/henderson",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/HNN-building-outside-2.jpg?itok=tz12yfuC",
+      "observed": ["Red brick upper frontage", "pale lower level", "broad blue glazed bays"],
+      "modelScope": "Source-backed color palette; the photograph does not establish exact facade division on the full mapped outline."
+    },
+    {
+      "osmId": "w68710071",
+      "name": "45 Mann Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/45-mann",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/MNN-building-outside-2.jpg?itok=37YeCcY6",
+      "observed": ["Dark and patterned light facade sections", "green roof edge and ground band", "glazed street level"],
+      "modelScope": "Source-backed palette and photographed street-front pattern; exact panel and window spacing is stylised."
+    },
+    {
+      "osmId": "w684646555",
+      "name": "Annex Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/annex",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/ANX-building-outside-7.jpg?itok=sbDpHyYO",
+      "observed": ["Red-brick lower floors", "light-panel upper floors", "dark horizontal floor bands"],
+      "modelScope": "Source-backed palette and photographed lower/upper material break on the street frontage; mass dimensions are stylised."
+    },
+    {
+      "osmId": "w264398863",
+      "name": "Thompson Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/thompson",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/THN-building-outdoor-2.jpg?itok=zFdFs3u-",
+      "observed": ["Pale concrete tower", "repeated horizontal window bands", "glazed lower floors"],
+      "modelScope": "Source-backed material palette and frontage rhythm; exact pier and window measurements are stylised."
+    },
+    {
+      "osmId": "w55411744",
+      "name": "Rideau Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/rideau",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2023-04/31.jpg?itok=8sFcSwTj",
+      "observed": ["Dark masonry tower", "tall glazed corner", "lighter street-level base"],
+      "modelScope": "Source-backed palette and one photographed facade treatment; glass location on the mapped frontage is approximate."
+    },
+    {
+      "osmId": "w152493249",
+      "name": "Friel Residence",
+      "page": "https://www.uottawa.ca/campus-life/housing/friel",
+      "photo": "https://www.uottawa.ca/campus-life/sites/g/files/bhrskd281/files/styles/max_width_l_1470px/public/2021-10/FRL-building-outside.jpg?itok=t5u9Z8gL",
+      "observed": ["Brown masonry upper floors", "light stone lower facade", "horizontal floor trim"],
+      "modelScope": "Source-backed palette and lower-facade material break; exact window positions and entrance geometry remain unmeasured."
+    },
+    {
+      "osmId": "w264398853",
+      "name": "Stanton Residence",
+      "page": "https://www.capitalmodern.ca/modern-places/stanton-residence/",
+      "photo": "https://www.capitalmodern.ca/wp-content/uploads/2023/06/P3270473-scaled-e1687965045820.jpg",
+      "observed": ["Brown brick tower", "vertical brick piers", "pale concrete window spandrels", "concrete plinth"],
+      "modelScope": "Building-specific architectural photo supports the facade palette and rhythm; exact bays, windows and plinth height remain stylised."
+    },
+    {
+      "osmId": "w264398854",
+      "name": "Marchand Residence",
+      "page": "https://www.capitalmodern.ca/modern-places/marchand-residence/",
+      "photo": "https://www.capitalmodern.ca/wp-content/uploads/2023/06/01-West-facade-Marchand-Residence-through-the-courtyard-scaled-e1687964330536.jpg",
+      "observed": ["Brown brick tower", "broad gray concrete strip on west facade", "horizontal rows of windows"],
+      "modelScope": "Building-specific west-facade photo supports the main material split; exact widths and window spacing remain stylised."
+    }
+  ]
+}

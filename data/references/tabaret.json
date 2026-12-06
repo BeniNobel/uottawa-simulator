@@ -1,0 +1,19 @@
+{
+  "place": "Tabaret Hall and front approach",
+  "osmIds": ["w68665449"],
+  "footprintBoundsMetres": { "eastWest": 94.1, "northSouth": 105.2, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.688, 45.423, -75.684, 45.426],
+    "observed": ["Several connected roof masses and an inner roof/courtyard opening", "Tree-covered Tabaret lawn immediately east of the building", "Paved approaches and streets on multiple sides"]
+  },
+  "groundSources": [
+    "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/tabaret-hall",
+    "https://www.uottawa.ca/current-students/sites/g/files/bhrskd286/files/2024-08/Fact%20Sheet%20EN_Accessibility%20Compliant.pdf",
+    "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2021-12/outdoor-spaces_map-uottawa.pdf"
+  ],
+  "observed": ["Four-storey, five-wing building", "Classical front portico with columns, central entrance, and broad stone staircase", "Ground-level accessible doors on southeast and southwest sides", "Tabaret lawn and Grand Allée are named outdoor spaces"],
+  "unknowns": ["Exact portico bay spacing and stair rise", "Façade material colour under neutral light", "Locations and sizes of rear courtyard doors"],
+  "confidence": "medium"
+}

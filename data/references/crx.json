@@ -1,0 +1,18 @@
+{
+  "place": "Learning Crossroads and terrace",
+  "osmIds": ["w638327780"],
+  "footprintBoundsMetres": { "eastWest": 83.4, "northSouth": 101.4, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.683186, 45.421516, -75.680786, 45.423316],
+    "observed": ["Angled and stepped roof outline", "Different roof surfaces, including planted or darker sections", "Paved pedestrian approaches on west and south sides"]
+  },
+  "groundSources": [
+    "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/learning-crossroads-crx",
+    "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2021-12/outdoor-spaces_map-uottawa.pdf"
+  ],
+  "observed": ["Completed in 2018 on the east side of Lamoureux Hall", "Southeast first-floor doors off Louis-Pasteur Private", "North-side first-floor door off University Private", "Learning Crossroads Terrace is a named outdoor space"],
+  "unknowns": ["Exact façade glazing grid", "Which roof sections are planted versus painted surfaces", "Terrace rail and stair dimensions"],
+  "confidence": "medium"
+}

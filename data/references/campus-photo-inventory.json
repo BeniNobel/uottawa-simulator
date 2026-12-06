@@ -1,0 +1,462 @@
+{
+  "scope": "Official uOttawa Facilities building directory, 34 building pages. Hero photo URLs are design references, not deployed assets.",
+  "buildings": [
+    {
+      "name": "1 Stewart",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/1-stewart",
+      "photo": {
+        "alt": "1 Stewart Street building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-06/1stewart_0.jpg?itok=D8YaiGpL"
+      },
+      "status": "ok",
+      "photoReview": "modelled from official exterior photo",
+      "osmId": "w211354756",
+      "observedDetails": [
+        "ochre upper facade",
+        "rust-red ground floor",
+        "dark projecting cornice",
+        "corner bay",
+        "narrow vertical windows"
+      ]
+    },
+    {
+      "name": "100 Laurier",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/100-laurier",
+      "photo": {
+        "alt": "100 Laurier building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/0fa24b9d-a07d-469e-81ce-24b7d3b18eab.jpeg?itok=2RXpMeEs"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for historic stone front bay and dark roofline",
+      "osmId": "w68665287",
+      "observedDetails": [
+        "fortress-like stone facade and dark roofline",
+        "raised central front bay with small turrets"
+      ]
+    },
+    {
+      "name": "100 Marie-Curie",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/100-marie-curie",
+      "photo": null,
+      "status": "ok",
+      "photoReview": "no building hero photo on page"
+    },
+    {
+      "name": "200 Lees (Block A & E)",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/200-lees-block-a-e",
+      "photo": null,
+      "status": "ok",
+      "photoReview": "no building hero photo on page"
+    },
+    {
+      "name": "200 Lees (FHS)",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/200-lees-fhs",
+      "photo": {
+        "alt": "200 Lees building - Faculty of Health Sciences",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2024-03/U%20of%20O%20FHS%20Drone%2001%20small.png?itok=RwpmxEI3"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w1095291061",
+      "observedDetails": [
+        "long light facade and river-facing entrance",
+        "courtyard and roof edge"
+      ]
+    },
+    {
+      "name": "Academic Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/academic-hall-smn",
+      "photo": {
+        "alt": "Academic Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/Acedemic%20Hall%20%281%29.jpg?itok=JO6Xka-v"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for upper arched windows and stone cornice",
+      "osmId": "w55448742",
+      "observedDetails": [
+        "pale stone facade with repeated arched upper windows",
+        "horizontal string course and dark projecting cornice"
+      ]
+    },
+    {
+      "name": "Advanced Research Complex",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/advanced-research-complex-arc",
+      "photo": {
+        "alt": "Advanced Research Complex",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-06/arc-uottawa.jpg?itok=shMNo86T"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for five-storey upper mass and glazed corner",
+      "osmId": "w307247853",
+      "observedDetails": [
+        "dark overhanging roof above a glazed taller volume",
+        "horizontal metal bands and glass frontage"
+      ]
+    },
+    {
+      "name": "Biosciences Complex",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/biosciences-complex",
+      "photo": {
+        "alt": "Biosciences Complex building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2026-09/Gendron%20Hall%20%28Biosciences%20Complex%29%20-%20Exterior%20-%20MAY%2012%202025.jpg?itok=urFV650V"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for glass frontage and masonry wing piers",
+      "osmId": "w60923582",
+      "observedDetails": [
+        "broad multi-storey glazed frontage",
+        "light masonry wings and vertical glass mullions"
+      ]
+    },
+    {
+      "name": "Brooks Complex",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/brooks-residence",
+      "photo": {
+        "alt": "Brooks Complex",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2025-06/Buildings%20-%20Exterior%20-%20MAY%2012%202025-19.jpg?itok=CSYuIaKh"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for brick piers and light panel facade",
+      "osmId": "w638327769",
+      "observedDetails": [
+        "red brick vertical piers and base",
+        "pale panel facade with regular window rows"
+      ]
+    },
+    {
+      "name": "Colonel By Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/colonel-hall-cby",
+      "photo": {
+        "alt": "Colonel By Hall building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/235e1133-ba88-44d8-b84e-bc89c2cc4e6d.jpeg?itok=KEG5jA8k"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for deep concrete bands and stair glazing",
+      "osmId": "w68710212",
+      "observedDetails": [
+        "projecting concrete floor bands",
+        "narrow dark vertical stair glazing"
+      ]
+    },
+    {
+      "name": "D'Iorio Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/diorio-hall",
+      "photo": {
+        "alt": "D'Iorio Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/D%27Iorio%20Hall%20%281%29.jpg?itok=xrtwuJkx"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for upper glass bands over mapped building passage",
+      "osmId": "w60923578",
+      "observedDetails": [
+        "broad glazed upper frontage with horizontal and vertical mullions",
+        "ground-level covered passage"
+      ]
+    },
+    {
+      "name": "Desmarais Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/desmarais-hall",
+      "photo": {
+        "alt": "Desmarais Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-06/desmarais_0.jpg?itok=mDDnQMih"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w264538297",
+      "observedDetails": [
+        "broad roof masses and glazed spine"
+      ]
+    },
+    {
+      "name": "Fauteux Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/fauteux-hall",
+      "photo": {
+        "alt": "Fauteux Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/ftx.png?itok=3SVJ2WrQ"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for light upper cladding and horizontal glazing",
+      "osmId": "w68665491",
+      "observedDetails": [
+        "light upper volume with continuous window ribbon",
+        "elevated passage shown in mapped geometry"
+      ]
+    },
+    {
+      "name": "Hagen Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/hagen-hall",
+      "photo": {
+        "alt": "Hagen Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2025-04/Hagen%20Hall%20-%20Copy.jpg?itok=2ZsNQxP6"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for Gothic stone facade and pointed upper windows",
+      "osmId": "w152488094",
+      "observedDetails": [
+        "stone buttresses and pointed window surrounds",
+        "dark parapet and masonry facade"
+      ]
+    },
+    {
+      "name": "Hamelin Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/hamelin-hall",
+      "photo": {
+        "alt": "Hamelin Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/Hamelin%20%281%29.jpg?itok=yaPrF4j_"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for mapped south entry arch and light masonry facade",
+      "osmId": "w123936823",
+      "observedDetails": [
+        "semicircular stone arch above the mapped south entrance",
+        "light masonry facade and large glazed bays"
+      ]
+    },
+    {
+      "name": "King Edward Buildings",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/king-edward-buildings",
+      "photo": null,
+      "status": "ok",
+      "photoReview": "no building hero photo on page"
+    },
+    {
+      "name": "Lamoureux Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/lamoureux-hall-lmx",
+      "photo": {
+        "alt": "Lamoureux Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/Lamoureux.jpg?itok=91vnK1Fe"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for rounded stair cores on mapped footprint",
+      "osmId": "w164257817",
+      "observedDetails": [
+        "rounded, vertically ribbed stair core",
+        "light facade with rows of compact windows"
+      ]
+    },
+    {
+      "name": "Learning Crossroads",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/learning-crossroads-crx",
+      "photo": {
+        "alt": "Learning Crossroads building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2025-01/UniOttawa_LearningCrossroadsCRX_1016_lg.jpg?itok=Sxi81TMg"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "observation": "Light panel facade, tall narrow glazing, glazed ground level, and dark roof box.",
+      "osmId": "w638327780"
+    },
+    {
+      "name": "Marion Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/marion-hall-mrn",
+      "photo": {
+        "alt": "Marion Hall (MRN)",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/Marion%20%281%29.jpg?itok=9b_5QSlu"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for canopy at mapped main entrance",
+      "osmId": "w68709953",
+      "observedDetails": [
+        "cantilevered metal canopy over mapped main entrance",
+        "low dark roof edge and glass entrance"
+      ]
+    },
+    {
+      "name": "Minto Sports Complex",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/minto-sports-complex",
+      "photo": {
+        "alt": "Minto Sports Complex",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/minto-sports-complex_0.jpg?itok=ZjvcqFOl"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for mapped north entrance and red glazed volume",
+      "osmId": "w172333296",
+      "observedDetails": [
+        "red raised volume around a tall glazed window grid",
+        "lower sports hall with horizontal dark window band"
+      ]
+    },
+    {
+      "name": "Montpetit Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/montpetit-hall-mnt",
+      "photo": {
+        "alt": "Montpetit Hall - exterior image",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2025-06/Buildings%20-%20Exterior%20-%20MAY%2012%202025-14.jpg?itok=j4uZCkSR"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "observation": "Sloping glazed atrium above south stairs, ramp, and open passage.",
+      "osmId": "w162799164"
+    },
+    {
+      "name": "Morisset Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/morisset-hall-mrt",
+      "photo": {
+        "alt": "Morisset Hall building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/thumbnail_1.jpeg?itok=PIPqPzqY"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "observation": "Concrete upper window boxes and dark horizontal glazing; separate uOttawa Library image confirms bilingual plaza-entrance sign.",
+      "osmId": "w68665290"
+    },
+    {
+      "name": "Perez Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/perez-hall",
+      "photo": {
+        "alt": "Perez Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/Perez%20%281%29.jpg?itok=JhtEyRwq"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for mapped entrance and tall glazed portal",
+      "osmId": "w165790733",
+      "observedDetails": [
+        "pale masonry facade with tall dark glazed portal",
+        "repeated rectangular upper windows"
+      ]
+    },
+    {
+      "name": "Power Plant",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/power-plant",
+      "photo": null,
+      "status": "ok",
+      "photoReview": "no building hero photo on page"
+    },
+    {
+      "name": "Roger Guindon Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/roger-guindon-hall-rgn",
+      "photo": {
+        "alt": "Roger Guindon Hall (RGN)",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/RGN.jpg?itok=J2IhSLoX"
+      },
+      "status": "ok",
+      "photoReview": "outside current main campus–Lees map extent (Alta Vista, 451 Smyth Road)"
+    },
+    {
+      "name": "SITE",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/site",
+      "photo": {
+        "alt": "SITE building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/thumbnail.jpeg?itok=eCQhd84D"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w34244676",
+      "observedDetails": [
+        "rail-facing glass atrium and structural bays"
+      ]
+    },
+    {
+      "name": "STEM Complex",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/stem-complex",
+      "photo": {
+        "alt": "STEM Building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/stem-building.jpg?itok=Y-XiMXah"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for patterned exterior screen and dark roof band",
+      "osmId": "w638327766",
+      "observedDetails": [
+        "blue facade with irregular pale circular pattern and small square windows",
+        "dark glazed ground strip and dark upper service band"
+      ]
+    },
+    {
+      "name": "Simard Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/simard-hall-smd",
+      "photo": {
+        "alt": "Simard hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/4c3d0724-8583-4bba-85b8-378340d74191.jpeg?itok=LsSFGjJm"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for arch at mapped entrance and pale brick facade",
+      "osmId": "w68665368",
+      "observedDetails": [
+        "pale brick window grid",
+        "arched doorway at mapped OSM entrance"
+      ]
+    },
+    {
+      "name": "Social Sciences Building",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/social-sciences-building",
+      "photo": {
+        "alt": "Social Sciences Building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/FSS%20BUILDING.jpeg?itok=f00KNuzP"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w638327786",
+      "observedDetails": [
+        "angled tower and planted roof sections"
+      ]
+    },
+    {
+      "name": "Séraphin-Marion Buildings",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/seraphin-marion-buildings",
+      "photo": {
+        "alt": "143 and 145 Séraphin-Marion",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-08/seraphin-marion2.jpg?itok=G2h3zJRJ"
+      },
+      "status": "ok",
+      "photoReview": "143 and 145 modelled from labelled official exterior photo; 147 and 155-157 excluded",
+      "osmIds": [
+        "w460374516",
+        "w460374515"
+      ],
+      "observedDetails": [
+        "separate red-brick house fronts",
+        "steep front gables",
+        "pale gable trim",
+        "tall narrow windows"
+      ]
+    },
+    {
+      "name": "Tabaret Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/tabaret-hall",
+      "photo": {
+        "alt": "Tabaret Hall",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-01/20200901-BF-MOVE_IN-198%20%281%29.jpg?itok=5HqsVBF9"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w68665449",
+      "observedDetails": [
+        "historic stone front and broad stair"
+      ]
+    },
+    {
+      "name": "University Centre",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/university-centre-ucu",
+      "photo": {
+        "alt": "University Centre building",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2023-07/9db3d33f-70ac-41be-8127-52848a25e200.jpeg?itok=HBnH3KKz"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "osmId": "w34244686",
+      "observedDetails": [
+        "stepped building wings and east ramp"
+      ]
+    },
+    {
+      "name": "Vanier Hall",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/vanier-hall-vnr",
+      "photo": {
+        "alt": "Vanier Hall 2025",
+        "url": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2025-06/Vanier%20Reduced_0.jpg?itok=0VYkpVzb"
+      },
+      "status": "ok",
+      "photoReview": "reviewed for model",
+      "observation": "Three-storey vertical concrete fins, recessed dark windows, and a glass-wing entrance.",
+      "osmId": "w638327782"
+    },
+    {
+      "name": "Wilbrod",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/wilbrod",
+      "photo": null,
+      "status": "ok",
+      "photoReview": "no building hero photo on page"
+    }
+  ],
+  "collected": "2026-12-04"
+}

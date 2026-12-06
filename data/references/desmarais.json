@@ -1,0 +1,15 @@
+{
+  "place": "Desmarais Hall and street approaches",
+  "osmIds": ["w264538297"],
+  "footprintBoundsMetres": { "eastWest": 61.6, "northSouth": 70.7, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.688363, 45.423105, -75.685963, 45.424905],
+    "observed": ["Tall building mass with two broad roof sections and a narrower glazed section", "Curved road and planted median west of the building", "Broad sidewalks on the south and east sides"]
+  },
+  "groundSources": ["https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/desmarais-hall"],
+  "observed": ["Twelve-storey building completed in 2007", "Accessible first-floor exterior doors on southeast and north sides", "Underground parking levels below the building"],
+  "unknowns": ["Precise stepback heights of separate roof masses", "Main entrance canopy shape", "Window-grid spacing and façade colour from an unshaded ground view"],
+  "confidence": "medium"
+}

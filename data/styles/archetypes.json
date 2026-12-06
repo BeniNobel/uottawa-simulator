@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "note": "Stylised fallback colours for buildings without a researched style record.",
+  "archetypes": {
+    "historic": { "wall": "#d3c4ac", "window": "#514f4b", "roof": "#968d7e", "trim": "#e4d5bd" },
+    "glass": { "wall": "#a6b9b8", "window": "#364f5a", "roof": "#6e8388", "trim": "#c8d1c9" },
+    "institutional": { "wall": "#baab94", "window": "#45545b", "roof": "#8f8b82", "trim": "#d2c6ad" },
+    "concrete": { "wall": "#babbb3", "window": "#45545b", "roof": "#8d8f89", "trim": "#d6d5cb" },
+    "house": { "wall": "#b9957e", "window": "#3f4c52", "roof": "#746960", "trim": "#d0baa4" },
+    "residence": { "wall": "#b7a698", "window": "#394955", "roof": "#77736e", "trim": "#c4b8a7" },
+    "ordinary": { "wall": "#c2ae98", "window": "#465059", "roof": "#8f8378", "trim": "#d3c0a7" }
+  }
+}

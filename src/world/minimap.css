@@ -1,0 +1,104 @@
+.minimap {
+  position: fixed;
+  z-index: 2;
+  top: calc(var(--mm-pad) + var(--st));
+  left: calc(var(--mm-pad) + var(--sl));
+  width: var(--mm);
+  height: var(--mm);
+  border: 1.5px solid rgb(255 255 255 / 0.55);
+  border-radius: 50%;
+  background: rgb(14 18 70 / 0.25);
+  box-shadow:
+    0 2px 14px rgb(14 18 70 / 0.28),
+    inset 0 0 0 1px rgb(14 18 70 / 0.12);
+  cursor: pointer;
+  touch-action: none;
+  opacity: 0.9;
+}
+.bigmap-back {
+  position: fixed;
+  z-index: 9;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: calc(12px + var(--st)) calc(12px + var(--sr)) calc(12px + var(--sb))
+    calc(12px + var(--sl));
+  touch-action: none;
+}
+.bigmap-back[hidden] {
+  display: none;
+}
+.bigmap {
+  width: min(86vmin, 650px);
+  padding: 10px;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 20px 55px rgb(0 0 0 / 0.25);
+}
+.bigmap__canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  touch-action: none;
+}
+.bigmap__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding-top: 9px;
+}
+.bigmap__status {
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.7;
+}
+.bigmap__actions {
+  display: flex;
+  gap: 7px;
+}
+.bigmap__actions button {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: rgb(246 238 242 / 0.08);
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.bigmap__actions button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.bigmap__actions button:not(:disabled):hover {
+  background: rgb(246 238 242 / 0.18);
+}
+@media (max-width: 800px) {
+  :root {
+    --mm: 132px;
+    --mm-pad: 10px;
+  }
+}
+@media (max-width: 520px) {
+  :root {
+    --mm: 108px;
+  }
+  .bigmap {
+    width: min(94vw, 650px);
+  }
+  .bigmap__footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .bigmap__actions button {
+    flex: 1;
+  }
+}

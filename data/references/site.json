@@ -1,0 +1,18 @@
+{
+  "place": "SITE and rail-side approach",
+  "osmIds": ["w34244676"],
+  "footprintBoundsMetres": { "eastWest": 116.3, "northSouth": 59.3, "source": "OSM footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.679849, 45.418487, -75.677449, 45.420287],
+    "observed": ["Long main roof parallel to the rail corridor", "Curved paved approach on the north side", "Repeated structural bays along the south rail-facing side"]
+  },
+  "groundSources": [
+    "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/site",
+    "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2021-12/outdoor-spaces_map-uottawa.pdf"
+  ],
+  "observed": ["Five-storey building with a south-facing glass atrium", "Ground-floor exterior doors off King Edward Avenue on the north side", "First-floor exterior catwalk between Colonel By Hall and SITE", "First-floor doors facing the O-Train on the southwest side", "SITE Terrace is a named outdoor space"],
+  "unknowns": ["Exact glass bay widths and rail-side stair geometry", "Catwalk cross-section and railing pattern", "Grade difference between King Edward and rail-facing entrances"],
+  "confidence": "medium"
+}

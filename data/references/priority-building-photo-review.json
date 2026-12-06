@@ -1,0 +1,128 @@
+{
+  "reviewed": "2026-12-05",
+  "records": [
+    {
+      "osmId": "w60923581",
+      "name": "141 Louis Pasteur",
+      "page": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2024-06/BT21-36856_CCC-230252%20%E2%80%93%20129%2C%20139%2C%20141%20Louis%20Pasteur%20Private%E2%80%93%20Hazardous%20Materials%20Survey%20and%202023%20Reassessment.pdf",
+      "photo": "Survey cover, page 1",
+      "observed": [
+        "Dark horizontal upper cladding",
+        "pale vertical entrance panels",
+        "low horizontal windows",
+        "two-storey structure",
+        "flat roof"
+      ],
+      "modelScope": "Photographed frontage receives the cladding rhythm and material palette. The full mapped outline keeps its existing geometry. Door position and panel widths remain unmeasured; the 6.4 m mapped two-storey height replaces a low DSM eave sample."
+    },
+    {
+      "osmId": "w264398861",
+      "name": "CAREG",
+      "page": "https://www.uottawa.ca/about-us/administration-services/facilities/projects-construction/access-management",
+      "photo": "Biosciences complex reference photograph",
+      "observed": [
+        "pale concrete and masonry",
+        "blue glass bands",
+        "vertical piers"
+      ],
+      "modelScope": "Shared complex imagery supports palette and bay rhythm, not a CAREG-specific door or subfootprint."
+    },
+    {
+      "osmId": "w68710222",
+      "name": "Gendron Hall",
+      "page": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2026-09/Gendron%20Hall%20%28Biosciences%20Complex%29%20-%20Exterior%20-%20MAY%2012%202025.jpg?itok=urFV650V",
+      "photo": "Official Gendron Hall exterior photograph",
+      "observed": [
+        "pale masonry towers",
+        "blue glass bands",
+        "vertical piers"
+      ],
+      "modelScope": "The frontage evokes the photographed glazing and pale masonry; photographed entrances are not placed without coordinates."
+    },
+    {
+      "osmId": "w638327765",
+      "name": "100 Marie Curie",
+      "page": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2024-06/BT21-36856_CCC-230252%20%E2%80%93%20100%20Marie%20Curie%20Private%20%E2%80%93%20Hazardous%20Materials%20Survey%20and%202023%20Reassessment.pdf",
+      "photo": "Official survey cover photograph",
+      "observed": [
+        "tan masonry",
+        "tall blue lower glazing",
+        "narrow upper windows"
+      ],
+      "modelScope": "The facade follows the observed material and window hierarchy. The separately documented north entrance remains the only located door."
+    },
+    {
+      "osmId": "w638327787",
+      "name": "Academic Writing Help Centre",
+      "page": "https://www.capitalmodern.ca/modern-places/academic-writing-help-centre/",
+      "photo": "Architectural survey and south facade photograph",
+      "observed": [
+        "single storey",
+        "concrete colonnade",
+        "recessed glazing",
+        "canopy fascia"
+      ],
+      "modelScope": "The photographed one-storey 4.3 m height replaces the generic 12 m map estimate. The shared footprint shell remains closed; an actual passage requires surveyed opening geometry."
+    },
+    {
+      "osmId": "w460673432",
+      "name": "Thompson Hall",
+      "page": "https://www.uottawa.ca/campus-life/housing/thompson",
+      "photo": "Official Thompson Residence exterior photograph showing adjoining low wing",
+      "observed": [
+        "pale precast concrete",
+        "low glazed wing",
+        "horizontal bands"
+      ],
+      "modelScope": "The photo supports the connected wing palette but not its exact facade bay positions. No extra entrance or overpass is inferred."
+    },
+    {
+      "osmId": "w485160833",
+      "name": "Bernard Syron Student Centre",
+      "page": "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2024-10/bt21-36856_ccc-230252_-_600_king_edward_avenue_-_hazardous_materials_survey_and_2023_reassessment.pdf",
+      "photo": "Official 600 King Edward survey cover photograph",
+      "observed": [
+        "red-brown brick",
+        "wide horizontal windows",
+        "glass-block vertical strip"
+      ],
+      "modelScope": "The photographed three-storey frontage keeps the mapped 9.6 m height instead of the low DSM eave. The exact door is not placed."
+    },
+    {
+      "osmId": "w68665305",
+      "name": "200 Wilbrod",
+      "page": "https://www.capitalmodern.ca/modern-places/200-wilbrod/",
+      "photo": "Architectural survey and exterior photographs",
+      "observed": [
+        "orange brick",
+        "glass-block windows",
+        "concrete floor bands"
+      ],
+      "modelScope": "Two-storey brick and glass-block composition is represented on one mapped frontage. The reported vestibule steps are not placed without precise orientation."
+    },
+    {
+      "osmId": "w638313811",
+      "name": "William Commanda Hall",
+      "page": "https://www.uottawa.ca/faculty-arts/institute-indigenous-research-studies/history/historical-throwback-inauguration-aboriginal-studies-program",
+      "photo": "Official exterior photograph of 52 University Private",
+      "observed": [
+        "white-painted brick",
+        "dark cornice",
+        "tall narrow windows"
+      ],
+      "modelScope": "The photo shows a low painted-brick wing and taller stone wing; a single footprint cannot resolve their exact volume split. No stair or door coordinates are inferred."
+    },
+    {
+      "osmId": "w460374513",
+      "name": "Alex Trebek Alumni Hall",
+      "page": "https://www.uottawa.ca/alumni/book-our-space",
+      "photo": "Official restoration description",
+      "observed": [
+        "historic masonry",
+        "restored cornice",
+        "narrow windows"
+      ],
+      "modelScope": "The historic palette is applied to the mapped house. The restored front porch is documented but not placed without a measured orientation and footprint."
+    }
+  ]
+}

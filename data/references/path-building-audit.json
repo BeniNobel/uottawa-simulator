@@ -1,0 +1,382 @@
+{
+  "counts": {
+    "below_elevated_building": 16,
+    "elevated": 11,
+    "building_passage": 17,
+    "below_grade": 7,
+    "covered": 2
+  },
+  "overlaps": [
+    {
+      "path": "w637342408",
+      "building": "w682193274",
+      "buildingName": null,
+      "lengthMetres": 12.8,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644247",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 18.4,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644418",
+      "building": "w789366467",
+      "buildingName": null,
+      "lengthMetres": 2.9,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644421",
+      "building": "w682193271",
+      "buildingName": "Fauteux Passerelle",
+      "lengthMetres": 13.0,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644421",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 9.0,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644912",
+      "building": "w162799164",
+      "buildingName": "Montpetit Hall",
+      "lengthMetres": 22.6,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644912",
+      "building": "w682193271",
+      "buildingName": "Fauteux Passerelle",
+      "lengthMetres": 12.6,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w680644912",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 13.9,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w76442281",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 4.7,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w76442325",
+      "building": "w789366467",
+      "buildingName": null,
+      "lengthMetres": 3.0,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789132336",
+      "building": "w162799164",
+      "buildingName": "Montpetit Hall",
+      "lengthMetres": 22.8,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366459",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 7.0,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366465",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 6.3,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366466",
+      "building": "w789366467",
+      "buildingName": null,
+      "lengthMetres": 3.0,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366471",
+      "building": "w682193274",
+      "buildingName": null,
+      "lengthMetres": 12.9,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366475",
+      "building": "w682193274",
+      "buildingName": null,
+      "lengthMetres": 13.7,
+      "category": "below_elevated_building"
+    },
+    {
+      "path": "w789366445",
+      "building": "w682193273",
+      "buildingName": "University Centre Terrace",
+      "lengthMetres": 14.0,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789366445",
+      "building": "w789366444",
+      "buildingName": "Jock Turcot University Centre",
+      "lengthMetres": 12.2,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789700961",
+      "building": "w68665368",
+      "buildingName": "Simard Hall",
+      "lengthMetres": 1.9,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789700962",
+      "building": "w68665368",
+      "buildingName": "Simard Hall",
+      "lengthMetres": 5.0,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789700964",
+      "building": "w68665368",
+      "buildingName": "Simard Hall",
+      "lengthMetres": 16.9,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789700965",
+      "building": "w68665368",
+      "buildingName": "Simard Hall",
+      "lengthMetres": 10.6,
+      "category": "below_grade"
+    },
+    {
+      "path": "w789700966",
+      "building": "w68665368",
+      "buildingName": "Simard Hall",
+      "lengthMetres": 18.7,
+      "category": "below_grade"
+    },
+    {
+      "path": "w1052529836",
+      "building": "w31813275",
+      "buildingName": "The Elizabeth",
+      "lengthMetres": 15.0,
+      "category": "building_passage"
+    },
+    {
+      "path": "w494687770",
+      "building": "w264398861",
+      "buildingName": "CAREG",
+      "lengthMetres": 17.7,
+      "category": "building_passage"
+    },
+    {
+      "path": "w630284233",
+      "building": "w584999366",
+      "buildingName": null,
+      "lengthMetres": 4.5,
+      "category": "building_passage"
+    },
+    {
+      "path": "w637343549",
+      "building": "w682193271",
+      "buildingName": "Fauteux Passerelle",
+      "lengthMetres": 12.9,
+      "category": "building_passage"
+    },
+    {
+      "path": "w637343551",
+      "building": "w682193272",
+      "buildingName": null,
+      "lengthMetres": 8.9,
+      "category": "building_passage"
+    },
+    {
+      "path": "w668504379",
+      "building": "w60923578",
+      "buildingName": "D'lorio Hall",
+      "lengthMetres": 16.1,
+      "category": "building_passage"
+    },
+    {
+      "path": "w680633169",
+      "building": "w584999303",
+      "buildingName": null,
+      "lengthMetres": 3.9,
+      "category": "building_passage"
+    },
+    {
+      "path": "w680633169",
+      "building": "w584999307",
+      "buildingName": null,
+      "lengthMetres": 3.9,
+      "category": "building_passage"
+    },
+    {
+      "path": "w690496645",
+      "building": "w68710402",
+      "buildingName": "The Citadel Apartments",
+      "lengthMetres": 22.0,
+      "category": "building_passage"
+    },
+    {
+      "path": "w711158252",
+      "building": "w152493245",
+      "buildingName": "Days Inn Downtown Ottawa",
+      "lengthMetres": 18.8,
+      "category": "building_passage"
+    },
+    {
+      "path": "w711159053",
+      "building": "w229833075",
+      "buildingName": "Theo Residence",
+      "lengthMetres": 30.6,
+      "category": "building_passage"
+    },
+    {
+      "path": "w711160418",
+      "building": "w229833075",
+      "buildingName": "Theo Residence",
+      "lengthMetres": 11.0,
+      "category": "building_passage"
+    },
+    {
+      "path": "w751115419",
+      "building": "w585000482",
+      "buildingName": null,
+      "lengthMetres": 7.3,
+      "category": "building_passage"
+    },
+    {
+      "path": "w780037057",
+      "building": "w152493249",
+      "buildingName": "Friel Residence",
+      "lengthMetres": 23.1,
+      "category": "building_passage"
+    },
+    {
+      "path": "w789082603",
+      "building": "w264398861",
+      "buildingName": "CAREG",
+      "lengthMetres": 10.9,
+      "category": "building_passage"
+    },
+    {
+      "path": "w789082606",
+      "building": "w264398861",
+      "buildingName": "CAREG",
+      "lengthMetres": 15.3,
+      "category": "building_passage"
+    },
+    {
+      "path": "w789366439",
+      "building": "w162799164",
+      "buildingName": "Montpetit Hall",
+      "lengthMetres": 15.7,
+      "category": "building_passage"
+    },
+    {
+      "path": "w1278293611",
+      "building": "w638327766",
+      "buildingName": "STEM Complex",
+      "lengthMetres": 11.3,
+      "category": "covered"
+    },
+    {
+      "path": "w789366473",
+      "building": "w638327786",
+      "buildingName": "Faculty of Social Sciences",
+      "lengthMetres": 22.9,
+      "category": "covered"
+    },
+    {
+      "path": "w402845970",
+      "building": "w485160762",
+      "buildingName": "Brooks Building",
+      "lengthMetres": 2.0,
+      "category": "elevated"
+    },
+    {
+      "path": "w402845970",
+      "building": "w68665491",
+      "buildingName": "Fauteux Hall",
+      "lengthMetres": 3.9,
+      "category": "elevated"
+    },
+    {
+      "path": "w402845970",
+      "building": "w789366467",
+      "buildingName": null,
+      "lengthMetres": 18.6,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366443",
+      "building": "w682193273",
+      "buildingName": "University Centre Terrace",
+      "lengthMetres": 44.1,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366443",
+      "building": "w789366444",
+      "buildingName": "Jock Turcot University Centre",
+      "lengthMetres": 44.1,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366446",
+      "building": "w682193273",
+      "buildingName": "University Centre Terrace",
+      "lengthMetres": 42.1,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366446",
+      "building": "w789366444",
+      "buildingName": "Jock Turcot University Centre",
+      "lengthMetres": 42.1,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366447",
+      "building": "w682193273",
+      "buildingName": "University Centre Terrace",
+      "lengthMetres": 60.0,
+      "category": "elevated"
+    },
+    {
+      "path": "w789366447",
+      "building": "w789366444",
+      "buildingName": "Jock Turcot University Centre",
+      "lengthMetres": 51.4,
+      "category": "elevated"
+    },
+    {
+      "path": "w789383678",
+      "building": "w682193273",
+      "buildingName": "University Centre Terrace",
+      "lengthMetres": 16.1,
+      "category": "elevated"
+    },
+    {
+      "path": "w789383678",
+      "building": "w789366444",
+      "buildingName": "Jock Turcot University Centre",
+      "lengthMetres": 16.1,
+      "category": "elevated"
+    }
+  ]
+}

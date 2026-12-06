@@ -1,0 +1,18 @@
+{
+  "place": "Jock Turcot University Centre and University Square",
+  "osmIds": ["w34244686", "w255243603", "w789366444"],
+  "footprintBoundsMetres": { "mainWingEastWest": 55.0, "mainWingNorthSouth": 73.0, "source": "OSM main-wing footprint, projected by elevation_common.py" },
+  "overhead": {
+    "collection": "DRAPE 2024",
+    "viewer": "https://gis.rvca.ca/server/rest/services/RVCA_DRAPE2024_Cache/MapServer",
+    "bbox": [-75.685081, 45.421712, -75.682681, 45.423512],
+    "observed": ["Several connected, stepped roof masses", "Paved walks and terraces east of the main mass", "Landscaped paths around the UCU wings"]
+  },
+  "groundSources": [
+    "https://www.uottawa.ca/about-us/administration-services/facilities/campus-maps/building/university-centre-ucu",
+    "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2021-12/outdoor-spaces_map-uottawa.pdf"
+  ],
+  "observed": ["Four storeys with two basement levels", "North-side first-floor doors reached by a ramp between Morisset and UCU", "East-side ground-floor doors reached by a ramp from the Copernicus greenspace", "UCU Outdoor Auditorium, Upper Terrace, University Square, and Jock Turcot University Centre Park are named outdoor spaces"],
+  "unknowns": ["Exact terrace elevations and retaining-wall heights", "Pattern dimensions in University Square", "Door bay positions along each connected UCU wing"],
+  "confidence": "medium"
+}
