@@ -1,0 +1,100 @@
+[
+  {
+    "id": "montpetit-square-approach",
+    "building": "w162799164",
+    "approachPath": "w789366437",
+    "kind": "main",
+    "coordinates": [-75.68284055, 45.4225210],
+    "source": "User screenshot (2026-12-03) places the Montpetit door beyond the upper end of OSM steps w789366437. User correction (2026-12-04) puts its frame against the northwest facade corner. The threshold is 1.43 m along the same wall from that corner; a paved landing connects back to the mapped stair top."
+  },
+  {
+    "id": "crx-north-montpetit-approach",
+    "building": "w638327780",
+    "approachPath": "w789132336",
+    "kind": "main",
+    "coordinates": [-75.681955, 45.422503],
+    "source": "User simulator screenshot (2026-12-03) identifies a door on Learning Crossroads near its north corner. OSM walkway w789132336 approaches this frontage from Montpetit; the uOttawa CRX building page confirms a north-side first-floor entrance off University Private. Position and width are stylised."
+  },
+  {
+    "id": "morisset-plaza-approach",
+    "building": "w68665290",
+    "approachPath": "w789366460",
+    "kind": "main",
+    "coordinates": [-75.6838895, 45.4232546],
+    "source": "User Google Earth image (2026-12-03) identifies a Morisset Library entrance facing the plaza. OSM walkway w789366460 follows that frontage but its approach is absent from the exported ground paint. Door and approach are stylised pending ground-level measurement."
+  },
+  {
+    "id": "morisset-west-stairs-door",
+    "building": "w68665290",
+    "approachPath": "w789698682",
+    "kind": "secondary",
+    "coordinates": [-75.684502604, 45.423068614],
+    "source": "User simulator and Google Earth screenshots (2026-12-05) identify a separate Morisset Library side door after the west-side stairs w789698682. User correction (2026-12-05) places the door down after the stairs. The threshold is where the descending stair centreline meets Morisset wall edge 61, 3.39 m beyond the lower mapped stair endpoint. Exact jamb width remains stylised."
+  },
+  {
+    "id": "minto-north-approach",
+    "building": "w172333296",
+    "approachPath": "w766043335",
+    "kind": "main",
+    "coordinates": [-75.6781099, 45.4206700],
+    "source": "User screenshot of the north Minto facade (2026-12-03); OSM path w766043335 ends 2.42 m from this wall. uOttawa's building page separately confirms northeast and south exterior entrances. Exact door width is stylised."
+  },
+  {
+    "id": "marie-curie-north",
+    "building": "w638327765",
+    "approachPath": "w789079357",
+    "kind": "main",
+    "coordinates": [-75.6804476, 45.4218254],
+    "source": "uOttawa 100 Marie-Curie building page identifies the first-floor north entrance facing Marie Curie Private; OSM path w789079357 ends 2.87 m from this north-facing wall. Mapbox Standard Satellite confirms the street and building orientation."
+  },
+  {
+    "id": "fss-northeast",
+    "building": "w638327786",
+    "approachPath": "w1278061632",
+    "kind": "main",
+    "coordinates": [-75.68356, 45.4218798],
+    "source": "uOttawa Social Sciences Building page identifies a first-floor exterior entrance at the northeast corner; OSM path w1278061632 ends on this corner wall. The separate southern-corner entrance requires a more precise location."
+  },
+  {
+    "id": "hamelin-south",
+    "building": "w123936823",
+    "approachPath": "w789700968",
+    "kind": "main",
+    "coordinates": [-75.6860106, 45.4236466],
+    "source": "uOttawa Hamelin Hall page identifies first-floor exterior doors on the south side; OSM path w789700968 approaches this south-facing wall."
+  },
+  {
+    "id": "lees-fhs-courtyard",
+    "building": "w1095291061",
+    "approachPath": "w1267814622",
+    "kind": "main",
+    "coordinates": [-75.6673537, 45.415424],
+    "source": "uOttawa 200 Lees FHS page identifies first-floor exterior doors in the courtyard between FHS and blocks A/E; OSM path w1267814622 ends 0.72 m from the east courtyard wall."
+  },
+  {
+    "id": "lees-fhs-south",
+    "building": "w1095291061",
+    "approachPath": "w1267814625",
+    "kind": "main",
+    "coordinates": [-75.6687703, 45.4152826],
+    "source": "uOttawa 200 Lees FHS page identifies first-floor exterior doors on the south side facing the Rideau River; OSM path w1267814625 ends 0.81 m from this south-facing wall."
+  },
+  {
+    "id": "vanier-glass-wing-stairs",
+    "building": "w638327782",
+    "approachPath": "w789366475",
+    "kind": "main",
+    "coordinates": [-75.682451, 45.4215277],
+    "stairSteps": 5,
+    "stairRiseMeters": 0.8,
+    "source": "User-provided Google Earth 3D image (2026-12-03) shows Vanier's glass-wing entrance at the right corner of the facade with five shallow stairs and a small canopy. The Earth cursor at the stair landing was 45°25′17.52″N, 75°40′56.78″W; the point was projected 1.14 m onto OSM Vanier wall w638327782. Walkway w789366475 crosses the adjacent plaza. Capital Modern independently documents Vanier's south facade entrance and renovated stairs. Stair rise is stylised."
+  },
+  {
+    "id": "friel-upper-approach",
+    "building": "w152493249",
+    "approachPath": "w780037056",
+    "kind": "main",
+    "coordinates": [-75.6834386, 45.4304111],
+    "source": "uOttawa's Friel move-in access diagram marks an upper entrance area, and its residence page confirms a reception at the entrance. OSM walkway w780037056 terminates on this northern building wall. The exact doorway position is inferred and stylised."
+  }
+]

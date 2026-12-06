@@ -1,0 +1,7 @@
+[
+  {
+    "osmId": "w763281778",
+    "keepFirstPoints": 2,
+    "source": "The OSM way shares its second node with Muze's footprint, then continues 9.3 m inside the building. The simulator models exterior routes only, so the visible footway stops at the wall."
+  }
+]

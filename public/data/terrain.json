@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "x0": -252,
+  "z0": -876,
+  "step": 2,
+  "width": 1088,
+  "height": 1066,
+  "originElevationMetres": 69.613,
+  "source": "Ontario Ottawa-Gatineau 2019-20 DTM Package H",
+  "sourceUrl": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/OttawaGatineau-DTM-H.zip",
+  "horizontalCrs": "EPSG:2959",
+  "verticalDatum": "CGVD2013",
+  "unit": "signed centimetres relative to origin",
+  "tiles": [
+    "1km184460502902020LOTTAWAGATINEAU_DTM.tif",
+    "1km184460503002020LOTTAWAGATINEAU_DTM.tif",
+    "1km184460503102020LOTTAWAGATINEAU_DTM.tif",
+    "1km184470502902020LOTTAWAGATINEAU_DTM.tif",
+    "1km184470503002020LOTTAWAGATINEAU_DTM.tif",
+    "1km184470503102020LOTTAWAGATINEAU_DTM.tif",
+    "1km184480502902020LOTTAWAGATINEAU_DTM.tif",
+    "1km184480503002020LOTTAWAGATINEAU_DTM.tif",
+    "1km184480503102020LOTTAWAGATINEAU_DTM.tif"
+  ]
+}
