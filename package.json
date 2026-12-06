@@ -1,0 +1,26 @@
+{
+  "name": "uottawa-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pack:world": "python3 tools/pack_world.py",
+    "predev": "python3 tools/pack_world.py",
+    "dev": "vite",
+    "prebuild": "python3 tools/pack_world.py",
+    "build": "tsc --noEmit && vite build",
+    "postbuild": "python3 tools/pack_world.py --prune-dist",
+    "typecheck": "tsc --noEmit",
+    "mp": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.181.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0",
+    "wrangler": "^4.169.1"
+  }
+}

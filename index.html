@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <title>uOttawa Simulator</title>
+    <meta
+      name="description"
+      content="A walkable, stylised University of Ottawa campus in your browser."
+    />
+    <meta name="theme-color" content="#0b0d1c" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/jpeg" href="/uottawa-logo.jpg" />
+    <meta property="og:title" content="uOttawa Simulator" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="A walkable, stylised University of Ottawa campus in your browser."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;1,300&display=swap"
+    />
+    <link rel="stylesheet" href="/src/fonts.css" />
+    <link rel="stylesheet" href="/src/hud.css" />
+    <script type="module" src="/src/uottawa.js"></script>
+    <style>
+      /* The title screen. While the world loads it sits on the sky gradient with the loading bar; when the first frame is
+     up the gradient fades to the live flyover (src/ui.js) and the bar gives way to the menu. */
+      .boot {
+        position: fixed;
+        inset: 0;
+        z-index: 9;
+        pointer-events: none;
+        background: linear-gradient(#16279a 0%, #4753c2 55%, #dcb3c8 100%);
+        transition: opacity 1.4s ease;
+      }
+      .boot.done {
+        opacity: 0;
+      }
+      .title {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: grid;
+        place-items: center;
+        padding: calc(24px + var(--st)) calc(24px + var(--sr))
+          calc(24px + var(--sb)) calc(24px + var(--sl));
+        transition:
+          opacity 0.7s ease,
+          visibility 0s 0.7s;
+      }
+      .title.off {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .title-shade {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 1.4s ease;
+        background: radial-gradient(
+          ellipse at 50% 46%,
+          rgb(4 5 14 / 0.5),
+          rgb(4 5 14 / 0.12) 62%,
+          rgb(4 5 14 / 0.42)
+        );
+      }
+      .title.ready .title-shade {
+        opacity: 1;
+      }
+      .title-cut {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        pointer-events: none;
+        background: #05060f;
+        opacity: 0;
+        transition: opacity 0.5s ease;
+      } /* ui.js moves it out of .title: cuts also happen in the game */
+      .title.ready.look .title-shade {
+        opacity: 0;
+      }
+      .title-cut.on {
+        opacity: 1;
+      }
+      .title-mid {
+        position: relative;
+        display: grid;
+        justify-items: center;
+        gap: clamp(22px, 4.5vh, 40px);
+        width: 100%;
+        transition:
+          opacity 0.45s ease,
+          transform 0.6s var(--ease);
+      }
+      .title.sub .title-mid {
+        opacity: 0;
+        transform: translateY(-10px);
+        pointer-events: none;
+      }
+      .title h1 {
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.1em 1em;
+        font-weight: 300;
+        font-size: clamp(17px, 3.9vw, 46px);
+        line-height: 1.25;
+        letter-spacing: 0.52em;
+        text-indent: 0.52em;
+        text-transform: uppercase;
+        text-align: center;
+        text-shadow: 0 2px 28px rgb(4 5 14 / 0.5);
+      }
+      .title h1 span:first-child {
+        text-transform: none;
+      }
+      .title-bar {
+        width: min(220px, 56vw);
+        height: 1px;
+        background: rgb(246 238 242 / 0.22);
+        overflow: hidden;
+        transition: opacity 0.5s ease;
+      }
+      /* transform-only, so the bar keeps creeping on the compositor while the main thread builds the world */
+      .title-bar b {
+        display: block;
+        height: 100%;
+        background: var(--ink);
+        transform-origin: 0 50%;
+        transform: scaleX(0);
+        transition: transform 0.25s linear;
+      }
+      .title-bar b.build {
+        transition: transform 6s cubic-bezier(0.15, 0.7, 0.3, 1);
+      }
+      .title-slot {
+        display: grid;
+        justify-items: center;
+        min-height: 112px;
+        align-content: start;
+      }
+      .title-slot > * {
+        grid-area: 1 / 1;
+      }
+      .title-note {
+        margin: 22px 0 0;
+        max-width: min(320px, 80vw);
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: center;
+        opacity: 0;
+        transition: opacity 0.6s ease;
+      }
+      .title-note.on {
+        opacity: 0.8;
+      }
+      .title.live .title-note {
+        display: none;
+      }
+      .title-menu {
+        display: grid;
+        gap: 10px;
+        width: min(300px, 78vw);
+        opacity: 0;
+        transform: translateY(8px);
+        pointer-events: none;
+        transition:
+          opacity 0.7s ease 0.15s,
+          transform 0.8s var(--ease) 0.15s;
+      }
+      .title-menu .btn {
+        width: 100%;
+        min-height: 50px;
+      }
+      .title.live .title-menu {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+      }
+      .title.live .title-bar {
+        opacity: 0;
+      }
+      .title-foot {
+        position: absolute;
+        left: calc(22px + var(--sl));
+        right: calc(22px + var(--sr));
+        bottom: calc(26px + var(--sb));
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        gap: 16px;
+        font-size: 11px;
+        letter-spacing: 0.26em;
+        text-transform: uppercase;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.8s ease;
+      }
+      .title.live:not(.sub) .title-foot {
+        opacity: 0.78;
+      }
+      .title-foot span {
+        transition: opacity 0.5s ease;
+        text-shadow: 0 1px 10px rgb(4 5 14 / 0.6);
+      }
+      .title-foot span.out {
+        opacity: 0;
+      }
+      .title-foot i {
+        font-style: normal;
+        opacity: 0.6;
+      }
+      @media (max-height: 460px) {
+        .title-mid {
+          gap: 14px;
+        }
+        .title-slot {
+          min-height: 0;
+        }
+        .title-menu {
+          grid-template-columns: repeat(2, 1fr);
+          width: min(620px, 92vw);
+        }
+        .title-menu .btn {
+          padding: 0 8px;
+          letter-spacing: 0.18em;
+          text-indent: 0.18em;
+        }
+        .title-foot {
+          bottom: calc(10px + var(--sb));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="boot" id="boot"></div>
+    <div class="title loading" id="title">
+      <div class="title-shade"></div>
+      <div class="title-cut" id="title-cut"></div>
+      <div class="title-mid">
+        <h1><span>uOTTAWA</span><span>Simulator</span></h1>
+        <div class="title-slot">
+          <div class="title-bar" role="progressbar" aria-label="Loading">
+            <b id="bar"></b>
+          </div>
+          <p class="title-note" id="title-note" role="status"></p>
+          <nav class="title-menu" id="title-menu">
+            <button class="btn solid" data-act="play">Play</button>
+            <button class="btn" data-act="look">Customize character</button>
+          </nav>
+        </div>
+      </div>
+      <div class="title-foot">
+        <span id="title-place"></span><span id="title-count"></span>
+      </div>
+    </div>
+    <script>
+      // Loading bar: data bytes fill 70 %, the world build creeps on to 96 %, the first rendered frame fades the sky away.
+      (() => {
+        const boot = document.getElementById("boot"),
+          title = document.getElementById("title"),
+          bar = document.getElementById("bar");
+        const set = (f) => {
+          bar.style.transform = `scaleX(${f})`;
+        };
+        let building = false;
+        window.__tritonLoad = {
+          progress(f) {
+            if (building) return;
+            set(0.7 * f);
+            if (f >= 1) {
+              building = true;
+              requestAnimationFrame(() => {
+                bar.className = "build";
+                set(0.96);
+              });
+            }
+          },
+        };
+        const skip = () => {
+          boot.remove();
+          if (!title.classList.contains("live")) {
+            title.remove();
+            document.body.classList.add("in-game");
+            if (window.triton) window.triton.title = false;
+          }
+        }; // never hide the game (or a crash) behind the curtain
+        let seen = 0; // createApp defines triton.bench last; two frames later the world is on screen
+        const wait = () => {
+          if (window.triton?.bench && ++seen > 2) {
+            bar.className = "";
+            set(1);
+            performance.mark("load:first-frame");
+            setTimeout(() => {
+              boot.classList.add("done");
+              title.classList.replace("loading", "ready");
+              setTimeout(() => boot.remove(), 1500);
+              setTimeout(skip, 6000);
+            }, 120);
+          } else requestAnimationFrame(wait);
+        };
+        requestAnimationFrame(wait);
+        // Before the world is up, a failure is said on the loading screen (a silent, stuck bar tells nobody anything); a slow
+        // phone gets a line saying it is still working. After that, an error only makes sure the title never hides the game.
+        const note = document.getElementById("title-note"),
+          up = () => !!window.triton?.bench;
+        const say = (m, keep) => {
+          if (!up() || keep) {
+            note.textContent = m;
+            note.classList.add("on");
+          }
+        };
+        const failed = (m) => {
+          if (up()) return skip();
+          if (String(m).includes("Failed to fetch")) {
+            say("Could not load the simulator. Check that the local server is running, then reload.");
+            return;
+          }
+          say(
+            "Could not start the game: " +
+              String(m || "unknown error").slice(0, 140) +
+              ". Try reloading, or a newer browser.",
+          );
+        };
+        addEventListener("error", (e) => {
+          if (!e.message && e.target !== window) return;
+          failed(e.message);
+        });
+        addEventListener("unhandledrejection", (e) =>
+          failed(e.reason?.message ?? e.reason),
+        );
+        setTimeout(() => {
+          if (!up() && !note.textContent)
+            say(
+              "Building the campus. On a phone this can take up to a minute.",
+            );
+        }, 12000);
+        try {
+          if (!document.createElement("canvas").getContext("webgl2"))
+            say("This browser has no WebGL 2, which the game needs.");
+        } catch {}
+      })();
+    </script>
+    <div id="reticle" class="reticle"></div>
+    <div class="credit">© OpenStreetMap contributors · Not affiliated with the University of Ottawa</div>
+  </body>
+</html>
